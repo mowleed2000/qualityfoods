@@ -187,3 +187,22 @@ h3 { font-size: 1.2rem; font-weight: 800; }
   .shelf img { aspect-ratio: 16 / 11; }
   .fascia { font-size: .82rem; letter-spacing: .04em; }
 }
+
+/* v3: inside (counter) + three interior photo cards */
+.inside { background: var(--stone); }
+.inside-grid { align-items: center; grid-template-columns: 1.35fr 1fr; }
+.inside-photo img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .7rem; border: 3px solid var(--bronze); box-shadow: 0 24px 50px -28px rgba(31,27,23,.7); }
+.inside-copy .range { margin-top: 1.5rem; }
+.shelf-grid-3 { grid-template-columns: repeat(3, 1fr); align-items: start; }
+.shelf-grid-3 .shelf img { aspect-ratio: 3 / 4; object-fit: cover; }
+.photo-note { margin-top: 1.4rem; font-size: .82rem; color: var(--muted); }
+@media (max-width: 860px) {
+  .inside-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+  .shelf-grid-3 { grid-template-columns: 1fr 1fr; }
+  .shelf-grid-3 .shelf:last-child { grid-column: 1 / -1; }
+  .shelf-grid-3 .shelf:last-child img { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 480px) {
+  .shelf-grid-3 { grid-template-columns: 1fr; }
+  .shelf-grid-3 .shelf img { aspect-ratio: 4 / 5; }
+}
